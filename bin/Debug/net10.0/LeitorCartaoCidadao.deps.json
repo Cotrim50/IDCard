@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LeitorCartaoCidadao/1.0.0": {
+        "dependencies": {
+          "pteidlib_dotnet": "3.14.0.5945"
+        },
+        "runtime": {
+          "LeitorCartaoCidadao.dll": {}
+        }
+      },
+      "pteidlib_dotnet/3.14.0.5945": {
+        "runtime": {
+          "pteidlib_dotnet.dll": {
+            "assemblyVersion": "3.14.0.5945",
+            "fileVersion": "3.14.0.5945"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LeitorCartaoCidadao/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "pteidlib_dotnet/3.14.0.5945": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

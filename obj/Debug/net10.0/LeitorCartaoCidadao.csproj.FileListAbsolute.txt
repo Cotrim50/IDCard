@@ -1,0 +1,17 @@
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.csproj.AssemblyReference.cache
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.AssemblyInfoInputs.cache
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.AssemblyInfo.cs
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.csproj.CoreCompileInputs.cache
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\bin\Debug\net10.0\LeitorCartaoCidadao.exe
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\bin\Debug\net10.0\LeitorCartaoCidadao.deps.json
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\bin\Debug\net10.0\LeitorCartaoCidadao.runtimeconfig.json
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\bin\Debug\net10.0\LeitorCartaoCidadao.dll
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\bin\Debug\net10.0\LeitorCartaoCidadao.pdb
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\bin\Debug\net10.0\pteidlib_dotnet.dll
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCa.BC627088.Up2Date
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.dll
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\refint\LeitorCartaoCidadao.dll
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.pdb
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\LeitorCartaoCidadao.genruntimeconfig.cache
+C:\Users\zescp\source\repos\TesteCC\LeitorCartaoCidadao\obj\Debug\net10.0\ref\LeitorCartaoCidadao.dll
